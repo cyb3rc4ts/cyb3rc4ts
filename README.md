@@ -1,7 +1,7 @@
 # Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,bash,git,github,vscode,linux,docker,nodejs&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,bash,git,github,vscode,linux,docker,nodejs&theme=dark" />
 </p>
 
 ---
