@@ -10,6 +10,7 @@
   <a href="https://fr.wikipedia.org/wiki/Rust_(langage)"><img src="https://skillicons.dev/icons?i=rust&theme=dark" title="Rust" alt="Rust" /></a>
   <a href="https://fr.wikipedia.org/wiki/Go_(langage)"><img src="https://skillicons.dev/icons?i=go&theme=dark" title="Go" alt="Go" /></a>
   <a href="https://fr.wikipedia.org/wiki/Python_(langage)"><img src="https://skillicons.dev/icons?i=python&theme=dark" title="Python" alt="Python" /></a>
+  <a href="https://fr.wikipedia.org/wiki/Ruby"><img src="https://skillicons.dev/icons?i=ruby&theme=dark" title="Ruby" alt="Ruby" /></a>
   <a href="https://fr.wikipedia.org/wiki/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" title="JavaScript" alt="JavaScript" /></a>
   <a href="https://fr.wikipedia.org/wiki/TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" title="TypeScript" alt="TypeScript" /></a>
   <a href="https://fr.wikipedia.org/wiki/Hypertext_Markup_Language"><img src="https://skillicons.dev/icons?i=html&theme=dark" title="HTML" alt="HTML" /></a>
@@ -40,7 +41,7 @@
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=cyb3rc4ts&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyb3rc4ts&layout=compact&theme=tokyonight&hide_border=true&langs_count=15" alt="Top Languages" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=cyb3rc4ts&layout=compact&theme=tokyonight&hide_border=true&langs_count=16" alt="Top Languages" />
 </p>
 
 <p align="center">
