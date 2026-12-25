@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./pfp-pixel.gif" width="220" alt="Mon chat en pixel art" />
+</p>
+
 # Technologies
 
 <p align="center">
