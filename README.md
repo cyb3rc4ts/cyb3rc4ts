@@ -40,10 +40,10 @@
 # GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=cyb3rc4ts&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=cyb3rc4ts&layout=compact&theme=tokyonight&hide_border=true&langs_count=16" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=cyb3rc4ts&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=cyb3rc4ts&layout=compact&theme=tokyonight&hide_border=true&langs_count=16&card_width=450" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=cyb3rc4ts&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=cyb3rc4ts&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
